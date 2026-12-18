@@ -101,33 +101,3 @@ data/
 ```powershell
 .\.venv\Scripts\python.exe train_transfer.py --smoke-test
 ```
-
-## CLI prediction
-
-```powershell
-.\.venv\Scripts\python.exe predict.py `
-  --checkpoint runs\mobilenet_v2\best_model.pt `
-  --image path\to\digit.png
-```
-
-## GitHub upload
-
-بعد إنشاء repository على GitHub:
-
-```powershell
-git init
-git add .
-git commit -m "Add Arabic-Indic digit recognition application"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
-git push -u origin main
-```
-
-استبدل `YOUR_USERNAME/YOUR_REPOSITORY` ببيانات repository الخاصة بك.
-
-## Notes
-
-- يجب الحفاظ على نفس قطبية الصور بين التدريب والاستدلال.
-- ملفات البيانات و`.venv` مستبعدة من GitHub عبر `.gitignore`.
-- checkpoint الخاص بـ Custom CNN موجود في المشروع، بينما checkpoints الخاصة
-  بـ Transfer Learning تُنشأ بعد التدريب.
