@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build / packaging
+*.egg-info/
+dist/
+build/
+
+# Streamlit
+.streamlit/
+
+# Local artifacts
+*.zip
+
+# Training data and generated datasets
+data/
+Arabic_digits/madbase/
+
+# Generated training runs
+runs/*
+!runs/mobilenet_v2/
+!runs/mobilenet_v2/*
+
+# Accidental local extraction folder
+NOT FOUND/
